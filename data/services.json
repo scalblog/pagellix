@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sites-augmentes",
+    "title": "Sites web augmentés",
+    "description": "Conception et développement de sites web performants, optimisés pour le référencement et enrichis de fonctionnalités avancées pour une expérience utilisateur exceptionnelle.",
+    "icon": "Globe",
+    "category": "web"
+  },
+  {
+    "id": "applications-web",
+    "title": "Applications web sur mesure",
+    "description": "Développement d'applications web interactives et réactives, adaptées aux besoins spécifiques de votre entreprise et de vos utilisateurs.",
+    "icon": "LayoutDashboard",
+    "category": "web"
+  },
+  {
+    "id": "extensions-navigateur",
+    "title": "Extensions navigateur",
+    "description": "Création d'extensions navigateur pour automatiser vos tâches récurrentes, améliorer votre productivité et simplifier vos processus métier.",
+    "icon": "Puzzle",
+    "category": "extension"
+  },
+  {
+    "id": "automatisation",
+    "title": "Automatisation & intégration",
+    "description": "Mise en place de solutions d'automatisation et d'intégration entre vos outils pour gagner du temps et réduire les erreurs manuelles.",
+    "icon": "Zap",
+    "category": "extension"
+  }
+]

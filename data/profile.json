@@ -1,0 +1,25 @@
+{
+  "name": "Pagellix Studio",
+  "title": "Créateur de sites web augmentés & extensions navigateur",
+  "description": "Pagellix Studio conçoit des sites web augmentés et des extensions navigateur pour l'automatisation, au service de la performance et de l'innovation de nos clients.",
+  "email": "contact@pagellix.com",
+  "url": "https://pagellix.com",
+  "ogImage": "/og-image.png",
+  "socialLinks": [
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/pagellix",
+      "icon": "Github"
+    },
+    {
+      "platform": "LinkedIn",
+      "url": "https://linkedin.com/company/pagellix",
+      "icon": "Linkedin"
+    },
+    {
+      "platform": "Medium",
+      "url": "https://medium.com/@scalblog",
+      "icon": "BookOpen"
+    }
+  ]
+}

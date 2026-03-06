@@ -1,0 +1,34 @@
+[
+  {
+    "id": "projet-vitrine",
+    "title": "Site vitrine augmenté",
+    "description": "Site web moderne et performant pour une entreprise de conseil, avec animations fluides et référencement optimisé.",
+    "image": "/images/projects/projet-vitrine.png",
+    "technologies": ["Next.js", "Tailwind CSS", "Framer Motion"],
+    "url": "https://example.com/projet-vitrine"
+  },
+  {
+    "id": "extension-productivite",
+    "title": "Extension de productivité",
+    "description": "Extension Chrome pour automatiser la collecte de données et la génération de rapports à partir de plateformes web.",
+    "image": "/images/projects/extension-productivite.png",
+    "technologies": ["TypeScript", "Chrome API", "React"],
+    "url": "https://example.com/extension-productivite"
+  },
+  {
+    "id": "plateforme-ecommerce",
+    "title": "Plateforme e-commerce",
+    "description": "Boutique en ligne sur mesure avec système de paiement intégré, gestion des stocks et tableau de bord analytique.",
+    "image": "/images/projects/plateforme-ecommerce.png",
+    "technologies": ["Next.js", "Stripe", "PostgreSQL"],
+    "url": "https://example.com/plateforme-ecommerce"
+  },
+  {
+    "id": "dashboard-analytics",
+    "title": "Tableau de bord analytique",
+    "description": "Application web de visualisation de données en temps réel avec graphiques interactifs et exports automatisés.",
+    "image": "/images/projects/dashboard-analytics.png",
+    "technologies": ["React", "D3.js", "Node.js"],
+    "url": "https://example.com/dashboard-analytics"
+  }
+]

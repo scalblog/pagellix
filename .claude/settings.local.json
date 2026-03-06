@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(powershell:*)",
+      "Read(//c/Users/scalb/Documents/pro/nextjs-learning/pagellix-studio-official-website/**)",
+      "Bash(cp -r pagellix-temp/node_modules pagellix/)",
+      "Bash(cp pagellix-temp/package.json pagellix/)",
+      "Bash(cp pagellix-temp/package-lock.json pagellix/)",
+      "Bash(cp pagellix-temp/tsconfig.json pagellix/)",
+      "Bash(cp pagellix-temp/next.config.ts pagellix/)",
+      "Bash(cp pagellix-temp/postcss.config.mjs pagellix/)",
+      "Bash(cp pagellix-temp/eslint.config.mjs pagellix/)",
+      "Bash(cp pagellix-temp/next-env.d.ts pagellix/)",
+      "Bash(cp -r pagellix-temp/app pagellix/)",
+      "Bash(cp -r pagellix-temp/public pagellix/)",
+      "Bash(cp pagellix-temp/.gitignore pagellix/)",
+      "Bash(rm -rf pagellix-temp)",
+      "Bash(npm install:*)",
+      "Bash(npx shadcn@latest:*)",
+      "Bash(mkdir:*)",
+      "Bash(node:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run:*)"
+    ]
+  }
+}

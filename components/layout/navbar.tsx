@@ -9,11 +9,11 @@ import { useActiveSection } from "@/lib/hooks/use-active-section"
 import { cn } from "@/lib/utils"
 
 const NAV_ITEMS = [
-  { id: "hero", label: "Accueil" },
-  { id: "services", label: "Services" },
-  { id: "portfolio", label: "Réalisations" },
-  { id: "articles", label: "Articles" },
-  { id: "contact", label: "Contact" },
+  { id: "hero", label: "Accueil", href: "/" },
+  { id: "services", label: "Services", href: "/#services" },
+  { id: "portfolio", label: "Réalisations", href: "/#portfolio" },
+  { id: "articles", label: "Articles", href: "/#articles" },
+  { id: "contact", label: "Contact", href: "/#contact" },
 ]
 
 export function Navbar() {
@@ -28,7 +28,7 @@ export function Navbar() {
     <nav className="fixed top-0 z-50 w-full border-b bg-background/80 backdrop-blur-sm">
       <div className="mx-auto flex h-16 max-w-5xl items-center justify-between px-6">
         <Link
-          href="#hero"
+          href="/"
           className="text-lg font-bold"
           onClick={handleClick}
         >
@@ -40,7 +40,7 @@ export function Navbar() {
           {NAV_ITEMS.map((item) => (
             <Link
               key={item.id}
-              href={`#${item.id}`}
+              href={item.href}
               className={cn(
                 "rounded-md px-3 py-2 text-sm font-medium transition-colors",
                 activeSection === item.id
@@ -80,7 +80,7 @@ export function Navbar() {
             {NAV_ITEMS.map((item) => (
               <Link
                 key={item.id}
-                href={`#${item.id}`}
+                href={item.href}
                 onClick={handleClick}
                 className={cn(
                   "rounded-md px-3 py-2 text-sm font-medium transition-colors",
